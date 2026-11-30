@@ -1,57 +1,9 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17">
-  <diagram name="第 1 页" id="Wcp5kZvG_MyIMVct6bZ5">
-    <mxGraphModel dx="1322" dy="1058" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <diagram name="第 1 页" id="dEifgCjcUL4lwIePnGhZ">
+    <mxGraphModel dx="922" dy="658" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="kjZMzQFVvC2BTwqkR0L4-1" target="kjZMzQFVvC2BTwqkR0L4-3" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="kjZMzQFVvC2BTwqkR0L4-1" target="kjZMzQFVvC2BTwqkR0L4-4" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="kjZMzQFVvC2BTwqkR0L4-1" target="kjZMzQFVvC2BTwqkR0L4-6" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-1" value="人脸识别模型&lt;br&gt;零样本迁移" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="5" y="73" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="kjZMzQFVvC2BTwqkR0L4-2" target="kjZMzQFVvC2BTwqkR0L4-7" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-2" value="数据端，需要手机、或者专用的识别人脸的机器" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-391" y="112" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" parent="1" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="83" y="261.0000000000001" as="sourcePoint" />
-            <mxPoint x="89" y="133" as="targetPoint" />
-            <Array as="points">
-              <mxPoint x="89" y="261" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-3" value="员工人脸&lt;span style=&quot;background-color: initial;&quot;&gt;数据库&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="5" y="261" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-4" value="（员工）开门的操作" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="189" y="122" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" parent="1" source="kjZMzQFVvC2BTwqkR0L4-5" target="kjZMzQFVvC2BTwqkR0L4-1" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-5" value="访客&lt;br&gt;“你好，我找谁谁谁”" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-239" y="-30" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-6" value="通知到钉钉" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="176" y="-50" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="kjZMzQFVvC2BTwqkR0L4-7" target="kjZMzQFVvC2BTwqkR0L4-1" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="kjZMzQFVvC2BTwqkR0L4-7" value="捕捉人脸的图像" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-234" y="117" width="120" height="60" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
