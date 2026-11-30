@@ -4,8 +4,8 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="L-DoZI6YIABOUQVd0Eal-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="64" y="107" width="120" height="60" as="geometry" />
+        <mxCell id="L-DoZI6YIABOUQVd0Eal-1" value="github的资源发布网站" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="181" y="148" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
