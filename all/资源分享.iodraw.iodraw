@@ -16,6 +16,9 @@
         <mxCell id="L-DoZI6YIABOUQVd0Eal-4" value="通过链接可以直接发布" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="203" y="128" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="L-DoZI6YIABOUQVd0Eal-5" value="通过链接可以直接发布" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="203" y="203" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
