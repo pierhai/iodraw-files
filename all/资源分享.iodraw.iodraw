@@ -34,8 +34,8 @@
         <mxCell id="L-DoZI6YIABOUQVd0Eal-10" value="小红书" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="365" y="436" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="L-DoZI6YIABOUQVd0Eal-11" value="bilibili视频" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="382" y="348" width="120" height="60" as="geometry" />
+        <mxCell id="L-DoZI6YIABOUQVd0Eal-11" value="解析" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="56" y="152" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
