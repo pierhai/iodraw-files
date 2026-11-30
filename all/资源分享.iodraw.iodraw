@@ -13,6 +13,9 @@
         <mxCell id="L-DoZI6YIABOUQVd0Eal-3" value="bilibili视频" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="362" y="328" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="L-DoZI6YIABOUQVd0Eal-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="L-DoZI6YIABOUQVd0Eal-4" target="L-DoZI6YIABOUQVd0Eal-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="L-DoZI6YIABOUQVd0Eal-4" value="通过链接可以直接发布" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="203" y="128" width="120" height="60" as="geometry" />
         </mxCell>
@@ -35,7 +38,7 @@
           <mxGeometry x="365" y="436" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="L-DoZI6YIABOUQVd0Eal-11" value="解析" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="-24" y="176" width="120" height="60" as="geometry" />
+          <mxGeometry x="-51" y="163" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
