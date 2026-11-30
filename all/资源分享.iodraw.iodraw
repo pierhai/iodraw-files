@@ -1,199 +1,199 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="dEifgCjcUL4lwIePnGhZ">
-    <mxGraphModel dx="1844" dy="1316" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1229" dy="877" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="arrival" target="face">
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="arrival" target="face" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="stream" target="face">
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="stream" target="face" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="face" target="quality">
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="face" target="quality" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="quality" target="employee">
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="quality" target="employee" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="employee" target="isstaff">
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="employee" target="isstaff" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e6" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="isstaff" target="policy">
+        <mxCell id="e6" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="isstaff" target="policy" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e7" value="否 / 无法确定" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="isstaff" target="visitor">
+        <mxCell id="e7" value="否 / 无法确定" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="isstaff" target="visitor" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="policy" target="verify">
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="policy" target="verify" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="verify" target="authorized">
+        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="verify" target="authorized" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e10" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="authorized" target="unlock">
+        <mxCell id="e10" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="authorized" target="unlock" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e11" value="否或不确定" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="authorized" target="manualconfirm">
+        <mxCell id="e11" value="否或不确定" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="authorized" target="manualconfirm" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="unlock" target="eventlog">
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="unlock" target="eventlog" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="manualconfirm" target="adminlog">
+        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="manualconfirm" target="adminlog" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="eventlog" target="adminlog">
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="eventlog" target="adminlog" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="visitor" target="dialog">
+        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="visitor" target="dialog" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="dialog" target="asr">
+        <mxCell id="e16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="dialog" target="asr" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="asr" target="intent">
+        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="asr" target="intent" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e18" value="找员工 / 预约来访" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="intent" target="findtag">
+        <mxCell id="e18" value="找员工 / 预约来访" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="intent" target="findtag" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e19" value="快递 / 外卖" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="intent" target="couriertag">
+        <mxCell id="e19" value="快递 / 外卖" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="intent" target="couriertag" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e20" value="其他 / 意图不明" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="intent" target="othertag">
+        <mxCell id="e20" value="其他 / 意图不明" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="intent" target="othertag" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="findtag" target="directory">
+        <mxCell id="e21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="findtag" target="directory" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="directory" target="ding">
+        <mxCell id="e22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="directory" target="ding" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="notify" target="approval">
+        <mxCell id="e23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="notify" target="approval" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e24" value="确认" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="approval" target="waitvisitor">
+        <mxCell id="e24" value="确认" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="approval" target="waitvisitor" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e25" value="未回复 / 拒绝" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="approval" target="humanhelp">
+        <mxCell id="e25" value="未回复 / 拒绝" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="approval" target="humanhelp" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="couriertag" target="courier">
+        <mxCell id="e26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="couriertag" target="courier" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="othertag" target="humanhelp">
+        <mxCell id="e27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="othertag" target="humanhelp" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="courier" target="record">
+        <mxCell id="e28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="courier" target="record" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="waitvisitor" target="record">
+        <mxCell id="e29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="waitvisitor" target="record" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="humanhelp" target="record">
+        <mxCell id="e30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="humanhelp" target="record" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="manualconfirm" target="record">
+        <mxCell id="e31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="manualconfirm" target="record" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e32" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="eventlog" target="record">
+        <mxCell id="e32" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="eventlog" target="record" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="record" target="adminlog">
+        <mxCell id="e33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="record" target="adminlog" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="arrival" value="人员到达入口" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="arrival" value="人员到达入口" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="435" y="15" width="115" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="stream" value="摄像头视频流" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="stream" value="摄像头视频流" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="578" y="15" width="112" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="face" value="摄像头检测到人脸" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="face" value="摄像头检测到人脸" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="545" y="85" width="134" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="quality" value="检查画面质量与活体&lt;br&gt;模糊、多人或疑似照片时不自动放行" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="quality" value="检查画面质量与活体&lt;br&gt;模糊、多人或疑似照片时不自动放行" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="515" y="157" width="194" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="employee" value="员工档案与人脸登记" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="employee" value="员工档案与人脸登记" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="737" y="173" width="143" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="isstaff" value="是否高置信度识别为在职员工？" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="isstaff" value="是否高置信度识别为在职员工？" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="680" y="244" width="193" height="43" as="geometry" />
         </mxCell>
-        <mxCell id="policy" value="门禁权限规则与现有控制器" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="policy" value="门禁权限规则与现有控制器" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="848" y="317" width="174" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="verify" value="核验员工状态与门禁权限" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="verify" value="核验员工状态与门禁权限" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="826" y="388" width="165" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="authorized" value="权限有效且安全校验通过？" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="authorized" value="权限有效且安全校验通过？" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="822" y="460" width="174" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="unlock" value="向现有门禁控制器发送开门请求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="unlock" value="向现有门禁控制器发送开门请求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="629" y="607" width="194" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="manualconfirm" value="不自动开门，提示人工确认" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="manualconfirm" value="不自动开门，提示人工确认" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="850" y="607" width="174" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="eventlog" value="记录识别结果与开门事件" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="eventlog" value="记录识别结果与开门事件" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="644" y="798" width="163" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="adminlog" value="管理后台查看记录与状态" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="adminlog" value="管理后台查看记录与状态" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="618" y="1166" width="164" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="visitor" value="进入访客接待流程" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="visitor" value="进入访客接待流程" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="225" y="388" width="135" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="dialog" value="语音唤醒与访客对话" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="dialog" value="语音唤醒与访客对话" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="220" y="460" width="145" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="asr" value="语音转文字：姓名、来访目的、找谁" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="asr" value="语音转文字：姓名、来访目的、找谁" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="196" y="532" width="193" height="48" as="geometry" />
         </mxCell>
-        <mxCell id="intent" value="来访类型或需求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="intent" value="来访类型或需求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="231" y="608" width="124" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="findtag" value="找员工 / 预约来访" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;fontColor=#1683f5;fontStyle=1;fontSize=11;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="findtag" value="找员工 / 预约来访" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;fontColor=#1683f5;fontStyle=1;fontSize=11;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="247" y="680" width="91" height="21" as="geometry" />
         </mxCell>
-        <mxCell id="couriertag" value="快递 / 外卖" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;fontColor=#1683f5;fontStyle=1;fontSize=11;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="couriertag" value="快递 / 外卖" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;fontColor=#1683f5;fontStyle=1;fontSize=11;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="129" y="740" width="66" height="21" as="geometry" />
         </mxCell>
-        <mxCell id="othertag" value="其他 / 意图不明" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;fontColor=#1683f5;fontStyle=1;fontSize=11;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="othertag" value="其他 / 意图不明" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;fontColor=#1683f5;fontStyle=1;fontSize=11;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="589" y="740" width="94" height="21" as="geometry" />
         </mxCell>
-        <mxCell id="directory" value="查询员工目录" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="directory" value="查询员工目录" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="237" y="727" width="112" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="ding" value="钉钉、员工目录、日志数据库" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="ding" value="钉钉、员工目录、日志数据库" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="377" y="727" width="183" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="notify" value="通过钉钉通知被访员工" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="notify" value="通过钉钉通知被访员工" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="368" y="800" width="151" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="approval" value="员工确认或安排接待？" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="approval" value="员工确认或安排接待？" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="367" y="873" width="153" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="courier" value="播报收件指引&lt;br&gt;必要时通知收件人" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="courier" value="播报收件指引&lt;br&gt;必要时通知收件人" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="94" y="872" width="134" height="47" as="geometry" />
         </mxCell>
-        <mxCell id="humanhelp" value="转人工或按访客规则处理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="humanhelp" value="转人工或按访客规则处理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="548" y="873" width="164" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="waitvisitor" value="告知访客等待地点或接待方式" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="waitvisitor" value="告知访客等待地点或接待方式" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="176" y="961" width="183" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="deny" value="提示联系前台或人工处理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="deny" value="提示联系前台或人工处理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="387" y="961" width="164" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="record" value="保存访客与处理记录" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" vertex="1" parent="1">
+        <mxCell id="record" value="保存访客与处理记录" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="516" y="1095" width="144" height="44" as="geometry" />
         </mxCell>
-        <mxCell id="e34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="ding" target="notify">
+        <mxCell id="e34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="ding" target="notify" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" edge="1" parent="1" source="deny" target="record">
+        <mxCell id="e35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="deny" target="record" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
