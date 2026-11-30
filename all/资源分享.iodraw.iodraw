@@ -7,8 +7,8 @@
         <mxCell id="L-DoZI6YIABOUQVd0Eal-1" value="github的资源发布网站" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="197" y="96" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="L-DoZI6YIABOUQVd0Eal-2" value="github的资源发布网站" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="201" y="175" width="120" height="60" as="geometry" />
+        <mxCell id="L-DoZI6YIABOUQVd0Eal-2" value="公众号" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="197" y="166" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
