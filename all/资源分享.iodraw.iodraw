@@ -17,13 +17,13 @@
           <mxGeometry x="203" y="128" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="L-DoZI6YIABOUQVd0Eal-5" value="AI介绍&lt;br&gt;添加关键词是否能够自动？" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="200" y="255" width="120" height="60" as="geometry" />
+          <mxGeometry x="203" y="228" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="L-DoZI6YIABOUQVd0Eal-6" value="可以自己录制视频，自己输入文本，看是否能够AI组合" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="200" y="333" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="L-DoZI6YIABOUQVd0Eal-7" value="资源的名称要一致" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="518" y="296" width="120" height="60" as="geometry" />
+          <mxGeometry x="536" y="273" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="L-DoZI6YIABOUQVd0Eal-8" value="linuxdo网站" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="365" y="42" width="120" height="60" as="geometry" />
