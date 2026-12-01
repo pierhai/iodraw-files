@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="mXnbODThubVAWr539V6B-1" value="github直连分享" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="343" y="194" width="120" height="60" as="geometry" />
+          <mxGeometry x="421" y="191" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="mXnbODThubVAWr539V6B-2" value="多个文件，多个链接" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="144" y="285" width="120" height="60" as="geometry" />
@@ -15,6 +15,9 @@
         </mxCell>
         <mxCell id="mXnbODThubVAWr539V6B-4" value="AI描述&lt;br&gt;添加关键词（未实现）" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="281" y="285" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mXnbODThubVAWr539V6B-5" value="公众号" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="421" y="377" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
