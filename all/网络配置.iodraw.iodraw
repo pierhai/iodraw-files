@@ -10,6 +10,9 @@
         <mxCell id="S-9k6rhg3ZCB1bcyRuLn-2" value="219.157.151.214" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="249" y="212" width="119" height="18" as="geometry" />
         </mxCell>
+        <mxCell id="S-9k6rhg3ZCB1bcyRuLn-3" value="192.168.1.116" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="68" y="311" width="120" height="35" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
