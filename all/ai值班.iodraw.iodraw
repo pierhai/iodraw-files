@@ -154,6 +154,11 @@
         <mxCell id="asr" value="语音转文字：姓名、来访目的、找谁" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="196" y="532" width="193" height="48" as="geometry" />
         </mxCell>
+        <mxCell id="L14KI3bCTxv_EnV-sPsc-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="intent" target="couriertag">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="156.3061174665179" y="738.9387860979352" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="intent" value="来访类型或需求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="231" y="608" width="124" height="44" as="geometry" />
         </mxCell>
