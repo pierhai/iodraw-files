@@ -1,16 +1,10 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="X7iE0PcKE9VZHw0kvAYS">
-    <mxGraphModel dx="763" dy="366" grid="0" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2748" dy="1316" grid="0" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="face" target="quality" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="dialog" target="asr" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="asr" target="intent" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="L14KI3bCTxv_EnV-sPsc-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="arrival" target="face">
@@ -104,11 +98,20 @@
         <mxCell id="adminlog" value="管理后台查看记录与状态" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="507" y="1191" width="164" height="44" as="geometry" />
         </mxCell>
+        <mxCell id="L14KI3bCTxv_EnV-sPsc-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="visitor" target="dialog">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="visitor" value="进入访客接待流程" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="225" y="388" width="135" height="44" as="geometry" />
         </mxCell>
+        <mxCell id="L14KI3bCTxv_EnV-sPsc-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="dialog" target="asr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="dialog" value="语音唤醒与访客对话" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="220" y="460" width="145" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="L14KI3bCTxv_EnV-sPsc-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="asr" target="intent">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="asr" value="语音转文字：姓名、来访目的、找谁" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="196" y="532" width="193" height="48" as="geometry" />
