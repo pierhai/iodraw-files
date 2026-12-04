@@ -108,7 +108,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="dialog" value="语音唤醒与访客对话&lt;div&gt;&lt;div&gt;收集来意&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
-          <mxGeometry x="220" y="434" width="145" height="70" as="geometry" />
+          <mxGeometry x="220" y="469" width="145" height="35" as="geometry" />
         </mxCell>
         <mxCell id="L14KI3bCTxv_EnV-sPsc-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="asr" target="intent">
           <mxGeometry relative="1" as="geometry" />
