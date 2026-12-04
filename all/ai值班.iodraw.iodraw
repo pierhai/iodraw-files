@@ -97,6 +97,16 @@
         <mxCell id="e33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="record" target="adminlog" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="L14KI3bCTxv_EnV-sPsc-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="arrival" target="face">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="493" y="80" />
+              <mxPoint x="570" y="80" />
+              <mxPoint x="570" y="70" />
+              <mxPoint x="612" y="70" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="arrival" value="人员到达入口" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="435" y="15" width="115" height="45" as="geometry" />
         </mxCell>
