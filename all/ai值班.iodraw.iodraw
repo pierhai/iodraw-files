@@ -163,6 +163,9 @@
         <mxCell id="intent" value="来访类型或需求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;dashed=1;dashPattern=2 2;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="231" y="608" width="124" height="44" as="geometry" />
         </mxCell>
+        <mxCell id="L14KI3bCTxv_EnV-sPsc-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="couriertag" target="courier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="couriertag" value="快递 / 外卖" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1683f5;fontColor=#1683f5;fontStyle=1;fontSize=11;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="129" y="740" width="66" height="21" as="geometry" />
         </mxCell>
@@ -192,7 +195,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="courier" value="播报收件指引&lt;br&gt;必要时通知收件人" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
-          <mxGeometry x="92" y="877" width="134" height="47" as="geometry" />
+          <mxGeometry x="71" y="856" width="134" height="47" as="geometry" />
         </mxCell>
         <mxCell id="humanhelp" value="转人工或按访客规则处理" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="444" y="884" width="164" height="44" as="geometry" />
