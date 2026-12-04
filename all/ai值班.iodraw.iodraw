@@ -111,6 +111,10 @@
         <mxCell id="L14KI3bCTxv_EnV-sPsc-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="stream">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="612.0884239560082" y="84.14286804199219" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="690" y="69" />
+              <mxPoint x="612" y="69" />
+            </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="stream" value="摄像头视频流" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
