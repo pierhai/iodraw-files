@@ -13,9 +13,6 @@
         <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="unlock" target="eventlog" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="manualconfirm" target="adminlog" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="eventlog" target="adminlog" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
