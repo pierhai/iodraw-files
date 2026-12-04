@@ -175,6 +175,9 @@
         <mxCell id="directory" value="查询员工目录" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="243" y="688" width="112" height="44" as="geometry" />
         </mxCell>
+        <mxCell id="L14KI3bCTxv_EnV-sPsc-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ding" target="notify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="ding" value="钉钉、员工目录、日志数据库" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="208" y="751" width="183" height="44" as="geometry" />
         </mxCell>
