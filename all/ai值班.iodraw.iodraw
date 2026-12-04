@@ -17,7 +17,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e11" value="否或不确定" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="authorized" target="manualconfirm" edge="1">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="909" y="555" />
+              <mxPoint x="961" y="555" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="unlock" target="eventlog" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -212,6 +217,9 @@
         </mxCell>
         <mxCell id="L14KI3bCTxv_EnV-sPsc-8" value="是" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="895" y="262" width="30" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="L14KI3bCTxv_EnV-sPsc-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.653;entryY=0.02;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="policy" target="verify">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
