@@ -225,6 +225,9 @@
         <mxCell id="L14KI3bCTxv_EnV-sPsc-25" value="确认" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="302" y="935" width="42" height="26" as="geometry" />
         </mxCell>
+        <mxCell id="L14KI3bCTxv_EnV-sPsc-27" value="否认" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="379" y="872" width="42" height="26" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
