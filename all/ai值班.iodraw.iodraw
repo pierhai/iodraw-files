@@ -95,13 +95,13 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="manualconfirm" value="不自动开门，提示人工确认" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
-          <mxGeometry x="911" y="612" width="174" height="44" as="geometry" />
+          <mxGeometry x="565" y="607" width="174" height="44" as="geometry" />
         </mxCell>
         <mxCell id="L14KI3bCTxv_EnV-sPsc-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="eventlog" target="record">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="eventlog" value="记录识别结果与开门事件" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
-          <mxGeometry x="644" y="798" width="163" height="44" as="geometry" />
+          <mxGeometry x="984" y="825" width="163" height="44" as="geometry" />
         </mxCell>
         <mxCell id="adminlog" value="管理后台查看记录与状态" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="506" y="1191" width="164" height="44" as="geometry" />
