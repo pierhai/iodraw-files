@@ -14,7 +14,7 @@
           <mxGeometry x="52" y="359" width="120" height="35" as="geometry" />
         </mxCell>
         <mxCell id="S-9k6rhg3ZCB1bcyRuLn-4" value="192.168.1.116" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="62" y="369" width="120" height="35" as="geometry" />
+          <mxGeometry x="191" y="336" width="120" height="35" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
