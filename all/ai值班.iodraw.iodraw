@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17">
   <diagram name="第 1 页" id="X7iE0PcKE9VZHw0kvAYS">
-    <mxGraphModel dx="1374" dy="658" grid="0" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="382" dy="183" grid="0" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -203,9 +203,6 @@
         </mxCell>
         <mxCell id="waitvisitor" value="告知访客等待地点或接待方式" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="176" y="961" width="183" height="44" as="geometry" />
-        </mxCell>
-        <mxCell id="deny" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
-          <mxGeometry x="358" y="1033" width="164" height="44" as="geometry" />
         </mxCell>
         <mxCell id="record" value="保存访客与处理记录" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f3ff;strokeColor=#d2e2f1;fontColor=#1683f5;fontStyle=1;fontSize=12;arcSize=18;" parent="1" vertex="1">
           <mxGeometry x="516" y="1095" width="144" height="44" as="geometry" />
