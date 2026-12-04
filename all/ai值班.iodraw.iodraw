@@ -47,9 +47,6 @@
             <mxPoint x="292.48571428571427" y="680" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e19" value="快递 / 外卖" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="intent" target="couriertag" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="e20" value="其他 / 意图不明" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a6a6a6;strokeWidth=1;endArrow=block;endFill=1;" parent="1" source="intent" target="othertag" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
